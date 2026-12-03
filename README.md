@@ -1,2 +1,2 @@
 # FOFEM
-Fire Order Fire Effects Model
+First Order Fire Effects Model
